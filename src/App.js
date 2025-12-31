@@ -73,7 +73,7 @@ export default function App() {
       {/* Navigation */}
       <nav className={`navbar ${isScrolled ? 'scrolled' : ''}`}>
         <div className="nav-container">
-          <div className="logo">{'</>'}Chimere Fintan</div>
+          <div className="logo">Chimere Fintan</div>
           
           <div className={`nav-links ${isMenuOpen ? 'active' : ''}`}>
             {['home', 'about', 'skills', 'projects', 'contact'].map(section => (
